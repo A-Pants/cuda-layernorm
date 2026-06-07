@@ -1,0 +1,15 @@
+# Compiled binaries
+*.o
+*.exe
+hello
+vector_add
+reduce
+layernorm_naive
+
+# Editor leftovers
+*.swp
+*.save
+.vscode/
+
+# Build directories
+build/
